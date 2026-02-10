@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>ILLUMINATI</title>
+
+<style>
+body{
+    margin:0;
+    background: radial-gradient(circle, #111 0%, #000 70%);
+    color:white;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    padding:40px;
+}
+
+h1{
+    font-size:48px;
+    letter-spacing:6px;
+    margin-bottom:10px;
+}
+
+p{
+    opacity:0.75;
+}
+
+.small{
+    font-size:12px;
+    opacity:0.5;
+    margin-top:20px;
+}
+
+.box{
+    border:1px solid white;
+    padding:20px;
+    margin:20px auto;
+    width:320px;
+}
+
+input, select, button{
+    margin-top:10px;
+    padding:10px;
+    width:100%;
+    box-sizing:border-box;
+}
+
+button{
+    background:white;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>ILLUMINATI</h1>
+<p>Panik yok. Relax. Son hafta hallederiz.</p>
+<p>Aktif üye: 4 – Kontenjan: belirsiz</p>
+
+<div class="box">
+<h3>Kurallar</h3>
+<p>• Bulunan fikir ekip ile paylaşılır.</p>
+<p>• Gizli ve habersiz iş yapılmaz.</p>
+<p>• Staj süresi: 3 ders günü / 5 akademik gün.</p>
+<p class="small">Bu sayfanın varlığını inkar edeceksin.</p>
+</div>
+
+<div class="box">
+<h3>Üyelik Başvurusu</h3>
+
+<input type="text" placeholder="İsim">
+
+<select>
+<option>Cinsiyet seç</option>
+<option>Erkek</option>
+<option>Kadın</option>
+<option>Belirtmek istemiyorum</option>
+</select>
+
+<input type="text" placeholder="Boy">
+
+<input type="text" placeholder="Gruptaki rolün ne olabilir?">
+
+<button onclick="basvuru()">Başvuruyu Gönder</button>
+</div>
+
+<p class="small">© Illuminati – Kuruluş tarihi bilinmiyor</p>
+
+<script>
+function basvuru(){
+
+    var rutbeler = [
+        "Çaylak ",
+        "Yedek Zihin",
+        "Stajyer ",
+        "şanzımant",
+        "kolpacı"
+    ];
+
+    var secilen = rutbeler[Math.floor(Math.random() * rutbeler.length)];
+
+    alert("Başvurunuz alınmıştır.\nAdmin işine gelince onaylayacaktır.\n\nSana uygun görülen rütbe: " + secilen + "\n\nBeklemede kal");
+}
+</script>
+
+</body>
+</html>
